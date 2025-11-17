@@ -1,0 +1,30 @@
+# Build files
+*.o
+Makefile
+moc_*.cpp
+moc_*.h
+ui_*.h
+
+# Qt
+.qmake.stash
+*.pro.user
+*.autosave
+
+# Executables
+FarmSCADA
+
+# Database
+*.db
+
+# IDE
+.qtcreator/
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build directories
+build/
+build-*/
